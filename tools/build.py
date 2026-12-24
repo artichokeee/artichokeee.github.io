@@ -320,7 +320,7 @@ def main():
     <p class="actions"><a class="btn" href="{utm(LEARN + '/', 'gh-pages-home')}">Курсы на Rusau Learn</a><a class="btn btn-ghost" href="/zadaniya/">Тестовые задания</a></p>
     <ul class="facts">
       <li><b>100 000+</b><span>человек прошли курсы</span></li>
-      <li><b>Stepik Awards 2025</b><span>"Прорыв года" у курса "Тестирование ПО с нуля"</span></li>
+      <li><b>Stepik Awards 2025&nbsp;и&nbsp;2026</b><span>"Прорыв года" у курса "Тестирование ПО с нуля" и "Образовательный дизайн" у командного "Лучший в IT"</span></li>
       <li><b>{total}</b><span>{plural(total, "тестовое задание", "тестовых задания", "тестовых заданий")} в открытой коллекции</span></li>
     </ul>
   </div>
